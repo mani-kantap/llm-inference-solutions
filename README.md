@@ -26,3 +26,5 @@ A collection of all available inference solutions for the LLMs
 
 
 
+| [Project Zero](https://github.com/shifulegend/project-zero) | shifulegend | CPU-optimized LLM inference engine written from scratch in C with zero dependencies. | CPU | Pure C99 single binary, BitNet b1.58 & GGUF support, SIMD (AVX-512/AVX2/NEON), OpenAI-compatible API, built-in web UI. | MIT |
+| [Project Zero](https://github.com/shifulegend/project-zero) | shifulegend | CPU-optimized LLM inference engine written from scratch in C with zero dependencies. | CPU | Pure C99 single binary, BitNet b1.58 & GGUF support, SIMD (AVX-512/AVX2/NEON), OpenAI-compatible API, built-in web UI. | MIT |
