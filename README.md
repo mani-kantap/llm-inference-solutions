@@ -22,7 +22,4 @@ A collection of all available inference solutions for the LLMs
 | [LMCache](https://github.com/LMCache/LMCache) | LMCache | Fast and cost-efficient inference. | CPU, GPU | Caching mechanisms, cost optimization, scalable serving. | Apache 2.0 |
 | [Litserve](https://github.com/Lightning-AI/LitServe) | Lightning.AI | Lightning-fast serving engine for AI models; flexible, easy, enterprise-scale. | CPU, GPU | Rapid deployment, flexible architecture, enterprise integration. | Apache 2.0 |
 | [DeepSeek Inference System Overview](https://github.com/deepseek-ai/open-infra-index/blob/main/202502OpenSourceWeek/day_6_one_more_thing_deepseekV3R1_inference_system_overview.md) | DeepSeek | Higher throughput and lower latency inference system. | CPU, GPU | Optimized performance, low latency, high throughput. | Proprietary |
-
-
-
-
+| [Project Zero](https://github.com/shifulegend/project-zero) | shifulegend | CPU-optimized LLM inference engine written from scratch in C with zero dependencies. | CPU | Pure C99 single binary, BitNet b1.58 & GGUF support, SIMD (AVX-512/AVX2/NEON), OpenAI-compatible API, built-in web UI. | MIT |
